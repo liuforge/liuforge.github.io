@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -33,14 +36,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9b17374f06adfea98d0189fff3c00b2d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f317a9f68969d5722eeebb48c6cc6c6a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -60,18 +64,18 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-light" data-bs-theme="light">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">刘俊言</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -84,20 +88,20 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./projects.html"> 
 <span class="menu-text">项目</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="https://github.com/liuforge" target="_blank" rel="noopener" title="GitHub"> 
-<i class="bi bi-github" role="img"></i>
-<span class="menu-text d-lg-none ms-1">GitHub</span></a>
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/liuforge"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:liujunyan0211@gmail.com"> <i class="bi bi-envelope" role="img">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="mailto:liujunyan0211@gmail.com" title="Email"> 
-<i class="bi bi-envelope" role="img"></i>
-<span class="menu-text d-lg-none ms-1">邮箱</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="assets/刘俊言简历.pdf" target="_blank" title="个人简历"> 
-<i class="bi bi-file-earmark-person" role="img"></i>
-<span class="menu-text ms-1">简历</span></a>
+    <a class="nav-link" href="./assets/刘俊言简历.pdf"> <i class="bi bi-file-earmark-person" role="img">
+</i> 
+<span class="menu-text">简历</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -112,27 +116,9 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">刘俊言</h1></header>
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">刘俊言</h1>
-</div>
-
-<div>
-  <div class="description">
-    刘俊言的个人主页。
-  </div>
-</div>
-
-
-<div class="quarto-title-meta column-page">
-
-    
-  
-    
-  </div>
-  
+<header id="title-block-header">
 
 
 </header>
@@ -148,7 +134,7 @@ ul.task-list li input[type="checkbox"] {
         <span class="profile-badge">算法工程师</span>
       </div>
       <p class="profile-handle">forge</p>
-      <p class="profile-summary">聚焦 Agentic RL、大模型后训练与 VLA 具身智能，探索复杂推理链路、企业级 RAG 与算法工程闭环。</p>
+      <p class="profile-summary">聚焦具身智能（分层 VLA 系统）与智能体强化学习后训练：从会搜索的智能体，走向会行动的机器人。</p>
       <div class="profile-contacts" aria-label="联系方式与简历">
         <a class="contact-pill" href="https://github.com/liuforge" target="_blank" rel="noopener">
           <i class="bi bi-github"></i> GitHub
@@ -191,7 +177,7 @@ ul.task-list li input[type="checkbox"] {
             </div>
             <span class="edu-period">2025.09 – 2028.06</span>
           </div>
-          <p class="edu-desc">研究方向：主攻 Agentic RL 与 VLA 具身决策；深耕检索增强生成（RAG）、Agent 多轮工具调用的对齐评测及业务时序大模型后训练（Post-training / GRPO）。</p>
+          <p class="edu-desc">研究方向：具身智能（分层 VLA 系统的规划与执行调度）与智能体强化学习后训练；以第一作者在 Pattern Recognition、Renewable Energy 发表时序基础模型论文。</p>
         </div>
 
         <div class="edu-card">
@@ -276,37 +262,37 @@ ul.task-list li input[type="checkbox"] {
     <div class="research-body">
       <div id="research-overview" class="research-overview">
         <div class="research-pillar-grid">
-          <div class="research-pillar-card">
-            <div class="pillar-head">
-              <i class="bi bi-robot"></i>
-              <span>Agentic Search &amp; 决策智能体</span>
+            <div class="research-pillar-card">
+              <div class="pillar-head">
+                <i class="bi bi-robot"></i>
+                <span>具身智能：分层 VLA 系统</span>
+              </div>
+              <p class="pillar-desc">
+                慢速 VLM 规划器驱动快速 VLA 策略（π0.5）时的运行时调度：何时请求规划、规划多远、如何在当前画面上重定位缓存子目标；RoboMME 上 6.5 万+ 次可复现闭环评测。
+              </p>
             </div>
-            <p class="pillar-desc">
-              面向复杂长链问答与运维排查，探索多轮搜索-反思-推理决策链（Search-Reason-Answer）的状态机与可回放环境构建。
-            </p>
-          </div>
-          <div class="research-pillar-card">
-            <div class="pillar-head">
-              <i class="bi bi-cpu"></i>
-              <span>LLM Post-training 策略</span>
+            <div class="research-pillar-card">
+              <div class="pillar-head">
+                <i class="bi bi-cpu"></i>
+                <span>智能体强化学习后训练</span>
+              </div>
+              <p class="pillar-desc">
+                基于 GRPO 的多轮智能体训练：训推分离系统（Ray + VERL + vLLM）、以结果为主的奖励设计与 reward hacking 防护、trace 驱动的 badcase 归因与回流。
+              </p>
             </div>
-            <p class="pillar-desc">
-              基于 LoRA-GRPO、PPO 等策略优化算法，探索大模型时序增强、预测修正、工具调用惩罚与细粒度奖励建模。
-            </p>
-          </div>
-          <div class="research-pillar-card">
-            <div class="pillar-head">
-              <i class="bi bi-shield-check"></i>
-              <span>证据契约与评测闭环</span>
+            <div class="research-pillar-card">
+              <div class="pillar-head">
+                <i class="bi bi-graph-up"></i>
+                <span>时序基础模型</span>
+              </div>
+              <p class="pillar-desc">
+                冻结时序基础模型的物理一致适配、高维多变量预测与任意 schema 时序生成；成果发表于 Pattern Recognition、Renewable Energy。
+              </p>
             </div>
-            <p class="pillar-desc">
-              聚焦非结构化文档深度解析（DeepDoc）、多路融合召回与引用归因，搭建 Trace Harness 自动化回归评测流。
-            </p>
           </div>
-        </div>
-        <div class="research-recent-strip">
-          <strong><i class="bi bi-journal-bookmark-fill"></i> 在研学术论文与竞赛</strong>
-          <span>AgentOS: Feedback-Driven Evolution of English Tutoring Policies · 阿里天池 AFAC2026 (Top 101/1400)</span>
+          <div class="research-recent-strip">
+          <strong><i class="bi bi-journal-bookmark-fill"></i> 论文（第一作者）与竞赛</strong>
+            <span>PACT · <em>Pattern Recognition</em> ｜ PhysAdapt · <em>Renewable Energy</em> ｜ Don't Wait for the Brain（在审）｜ OmniPlan（在审）｜ 阿里天池 AFAC2026（101/1400）</span>
         </div>
       </div>
     </div>
@@ -339,33 +325,32 @@ ul.task-list li input[type="checkbox"] {
   <div class="kanban-board-box profile-note" aria-label="项目经历看板">
     <div class="kanban-board" id="project-grid">
 
-      <!-- Track 1: Agentic 检索与推理 -->
-      <div class="kanban-col" data-track="search-rag">
+      <!-- Track 1: 具身智能与 Agentic RL -->
+      <div class="kanban-col" data-track="embodied-rl">
         <div class="kanban-col-head">
           <div class="kanban-col-title-group">
             <span class="kanban-col-dot dot-cyan"></span>
-            <span class="kanban-col-title">Agentic 检索与推理</span>
+            <span class="kanban-col-title">具身智能与 Agentic RL</span>
           </div>
-          <span class="kanban-count-pill" id="count-search-rag">3</span>
+          <span class="kanban-count-pill" id="count-embodied-rl">2</span>
         </div>
-        <p class="kanban-col-desc">RAG / RL 搜索 / 证据契约评测</p>
+        <p class="kanban-col-desc">分层 VLA 系统 / 智能体强化学习后训练</p>
         <div class="kanban-cards-stack">
 
-          <a class="trello-card repo-card is-featured" href="projects/ragflow.html" data-kind="project" data-sort="2026071" data-search="ragflow rag deepdoc agentic deepread graphrag mcp sandbox hybrid retrieval 知识库 文档解析 检索">
+          <a class="trello-card repo-card is-featured" href="https://liuforge.github.io/dont-wait-for-the-brain/" data-kind="project" data-sort="202611" data-search="dont wait for the brain vla 具身 机器人 分层规划 pi0.5 robomme 延迟 调度 vlm planner">
             <div class="trello-card-head">
-              <span class="trello-card-title">RAGFlow</span>
+              <span class="trello-card-title">Don't Wait for the Brain</span>
               <span class="trello-card-badge featured">精选项目</span>
             </div>
-            <p class="trello-card-desc">企业级 RAG 平台工程拆解，把 DeepDoc 文档解析、异步索引、混合检索、引用归因、Agentic DeepRead、GraphRAG 和 MCP 接成闭环。</p>
+            <p class="trello-card-desc">分层 VLA 机器人智能体的延迟感知调度：慢速 VLM 规划器 + π0.5 策略，提前请求规划、按截止期决定规划深度、在当前画面上重定位缓存子目标。</p>
             <div class="trello-card-tags">
-              <span class="trello-tag">RAG Platform</span>
-              <span class="trello-tag">DeepDoc</span>
-              <span class="trello-tag">GraphRAG</span>
-              <span class="trello-tag">MCP</span>
+              <span class="trello-tag">VLA</span>
+              <span class="trello-tag">具身智能</span>
+              <span class="trello-tag">RoboMME</span>
             </div>
             <div class="trello-card-footer">
-              <span><i class="bi bi-calendar3"></i> 2026.07</span>
-              <span class="trello-arrow">详情 <i class="bi bi-chevron-right"></i></span>
+              <span><i class="bi bi-calendar3"></i> 2026.11 - 至今</span>
+              <span class="trello-arrow">项目页 <i class="bi bi-chevron-right"></i></span>
             </div>
           </a>
 
@@ -386,6 +371,39 @@ ul.task-list li input[type="checkbox"] {
             </div>
           </a>
 
+        </div>
+      </div>
+
+      <!-- Track 2: Agentic 检索与应用落地 -->
+      <div class="kanban-col" data-track="search-rag">
+        <div class="kanban-col-head">
+          <div class="kanban-col-title-group">
+            <span class="kanban-col-dot dot-amber"></span>
+            <span class="kanban-col-title">Agentic 检索与应用落地</span>
+          </div>
+          <span class="kanban-count-pill" id="count-search-rag">3</span>
+        </div>
+        <p class="kanban-col-desc">RAG 平台 / 证据推理评测 / 多智能体</p>
+        <div class="kanban-cards-stack">
+
+          <a class="trello-card repo-card is-featured" href="projects/ragflow.html" data-kind="project" data-sort="2026071" data-search="ragflow rag deepdoc agentic deepread graphrag mcp sandbox hybrid retrieval 知识库 文档解析 检索">
+            <div class="trello-card-head">
+              <span class="trello-card-title">RAGFlow</span>
+              <span class="trello-card-badge featured">精选项目</span>
+            </div>
+            <p class="trello-card-desc">企业级 RAG 平台工程拆解，把 DeepDoc 文档解析、异步索引、混合检索、引用归因、Agentic DeepRead、GraphRAG 和 MCP 接成闭环。</p>
+            <div class="trello-card-tags">
+              <span class="trello-tag">RAG Platform</span>
+              <span class="trello-tag">DeepDoc</span>
+              <span class="trello-tag">GraphRAG</span>
+              <span class="trello-tag">MCP</span>
+            </div>
+            <div class="trello-card-footer">
+              <span><i class="bi bi-calendar3"></i> 2026.07</span>
+              <span class="trello-arrow">详情 <i class="bi bi-chevron-right"></i></span>
+            </div>
+          </a>
+
           <a class="trello-card repo-card" href="projects/afac2026.html" data-kind="project" data-sort="202607" data-search="afac2026 金融长文本证据推理 评测 harness agent 阿里天池">
             <div class="trello-card-head">
               <span class="trello-card-title">AFAC2026</span>
@@ -402,19 +420,36 @@ ul.task-list li input[type="checkbox"] {
             </div>
           </a>
 
+          <a class="trello-card repo-card is-featured" href="projects/ai-market-center.html" data-kind="project" data-sort="2026072" data-search="ai获客通 ai market center 营销获客 中台 小红书 线索 crm feishu next fastapi">
+            <div class="trello-card-head">
+              <span class="trello-card-title">AI 获客通</span>
+              <span class="trello-card-badge featured">精选项目</span>
+            </div>
+            <p class="trello-card-desc">通用 AI 营销获客中台，把内容洞察、AI 文案、半自动发布、线索解析、销售跟进和 BI 复盘接成闭环。</p>
+            <div class="trello-card-tags">
+              <span class="trello-tag">AI SaaS</span>
+              <span class="trello-tag">获客 CRM</span>
+              <span class="trello-tag">Feishu BI</span>
+            </div>
+            <div class="trello-card-footer">
+              <span><i class="bi bi-calendar3"></i> 2026.07</span>
+              <span class="trello-arrow">详情 <i class="bi bi-chevron-right"></i></span>
+            </div>
+          </a>
+
         </div>
       </div>
 
-      <!-- Track 2: 模型训练与垂直算法 -->
+      <!-- Track 3: 模型训练与垂直场景 -->
       <div class="kanban-col" data-track="post-train">
         <div class="kanban-col-head">
           <div class="kanban-col-title-group">
-            <span class="kanban-col-dot dot-amber"></span>
-            <span class="kanban-col-title">模型训练与垂直算法</span>
+            <span class="kanban-col-dot dot-purple"></span>
+            <span class="kanban-col-title">模型训练与垂直场景</span>
           </div>
-          <span class="kanban-count-pill" id="count-post-train">2</span>
+          <span class="kanban-count-pill" id="count-post-train">3</span>
         </div>
-        <p class="kanban-col-desc">小模型实验 / 垂直领域微调</p>
+        <p class="kanban-col-desc">小模型预训练 / 垂直领域应用</p>
         <div class="kanban-cards-stack">
 
           <a class="trello-card repo-card" href="projects/nanochat-zh.html" data-kind="project" data-sort="202606" data-search="nanochat zh 中文 babylm tokenizer 预训练 后训练">
@@ -447,38 +482,6 @@ ul.task-list li input[type="checkbox"] {
             </div>
             <div class="trello-card-footer">
               <span><i class="bi bi-calendar3"></i> 2025.09 - 2025.10</span>
-              <span class="trello-arrow">详情 <i class="bi bi-chevron-right"></i></span>
-            </div>
-          </a>
-
-        </div>
-      </div>
-
-      <!-- Track 3: 多智能体与中台落地 -->
-      <div class="kanban-col" data-track="multi-agent">
-        <div class="kanban-col-head">
-          <div class="kanban-col-title-group">
-            <span class="kanban-col-dot dot-purple"></span>
-            <span class="kanban-col-title">多智能体与中台落地</span>
-          </div>
-          <span class="kanban-count-pill" id="count-multi-agent">2</span>
-        </div>
-        <p class="kanban-col-desc">营销获客中台 / POI 推荐闭环</p>
-        <div class="kanban-cards-stack">
-
-          <a class="trello-card repo-card is-featured" href="projects/ai-market-center.html" data-kind="project" data-sort="2026072" data-search="ai获客通 ai market center 营销获客 中台 小红书 线索 crm feishu next fastapi">
-            <div class="trello-card-head">
-              <span class="trello-card-title">AI 获客通</span>
-              <span class="trello-card-badge featured">精选项目</span>
-            </div>
-            <p class="trello-card-desc">通用 AI 营销获客中台，把内容洞察、AI 文案、半自动发布、线索解析、销售跟进和 BI 复盘接成闭环。</p>
-            <div class="trello-card-tags">
-              <span class="trello-tag">AI SaaS</span>
-              <span class="trello-tag">获客 CRM</span>
-              <span class="trello-tag">Feishu BI</span>
-            </div>
-            <div class="trello-card-footer">
-              <span><i class="bi bi-calendar3"></i> 2026.07</span>
               <span class="trello-arrow">详情 <i class="bi bi-chevron-right"></i></span>
             </div>
           </a>
@@ -650,7 +653,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -659,8 +663,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -674,6 +739,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -836,44 +902,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -971,6 +1047,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
