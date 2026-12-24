@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="刘俊言的 MR-Search Agentic RL 项目。">
+<meta name="description" content="刘俊言基于开源 MR-Search 框架的运维搜索智能体 RL 后训练项目。">
 
-<title>MR-Search 项目 SOP、Badcase 与解决方案沉淀 – 刘俊言</title>
+<title>运维搜索智能体 RL 后训练（基于开源 MR-Search 框架） – 刘俊言</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -119,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">MR-Search 项目 SOP、Badcase 与解决方案沉淀</h1></header>
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">运维搜索智能体 RL 后训练（基于开源 MR-Search 框架）</h1></header>
 
 <header id="title-block-header">
 
@@ -158,10 +158,10 @@ ul.task-list li input[type="checkbox"] {
 <div class="eyebrow">
 <p>Project Report</p>
 </div>
-<section id="mr-search-项目-sopbadcase-与解决方案沉淀" class="level1">
-<h1>MR-Search 项目 SOP、Badcase 与解决方案沉淀</h1>
+<section id="运维搜索智能体-rl-后训练sopbadcase-与解决方案沉淀" class="level1">
+<h1>运维搜索智能体 RL 后训练：SOP、Badcase 与解决方案沉淀</h1>
 <p class="lead">
-MR-Search 训练的是 search-reason-answer loop：模型不仅要会搜，还要会读、会反思、会停，并把证据真正转成 grounded final answer。
+本项目基于开源 MR-Search 框架（Meta-RL with Self-Reflection，多 episode 自反思搜索），我负责把它落到运维 SaaS 复杂问答：搭建三机训推分离系统与检索服务、设计奖励与硬约束、建立 trace 诊断闭环。训练的是 search-reason-answer loop：模型不仅要会搜，还要会读、会反思、会停，并把证据真正转成 grounded final answer。
 </p>
 <div class="kpi-grid">
 <div class="kpi-card">
